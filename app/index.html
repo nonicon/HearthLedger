@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HearthLedger — a household budget site for the Alvarez family. Track income, spending, budgets, bills, savings goals and monthly reports, all offline in your browser.">
+<title>HearthLedger — Household Budget</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/dashboard">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3 3 15h4v13h8v-9h2v9h8V15h4L16 3z" fill="#f7f2e9"/><path d="M13 28v-9h6v9" fill="#c96f4a"/></svg>
+      </span>
+      <span class="brand-text"><strong>HearthLedger</strong><small>Every dollar has a home</small></span>
+    </a>
+    <p class="household-chip" id="household-chip">Alvarez Household</p>
+  </div>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap nav-inner" id="main-nav">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/income" data-route="income">Income &amp; Expenses</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/goals" data-route="goals">Savings Goals</a>
+      <a href="#/reports" data-route="reports">Monthly Reports</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+    </div>
+  </nav>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>HearthLedger keeps your household budget on your own device. Your data lives in this browser only — nothing is sent anywhere.</p>
+    <p class="footer-note">Sample data: the Alvarez household, June – November 2026. Edit anything; use Settings to reset.</p>
+  </div>
+</footer>
+<script src="js/seed.js"></script>
+<script src="js/format.js"></script>
+<script src="js/state.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/views.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
